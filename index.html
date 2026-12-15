@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Award Results | Project Nightshade</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --gold: #f7c948; --red: #d6313f; --green: #3fd17a; --muted: #9fb7a8; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; background: #000; color: #f4f8fb; }
+  body {
+    font-family: "Space Grotesk", system-ui, sans-serif;
+    display: flex; align-items: center; justify-content: center;
+    text-align: center; padding: 24px;
+    background:
+      radial-gradient(60% 50% at 50% 40%, rgba(214,49,63,0.16), transparent 70%),
+      radial-gradient(50% 40% at 50% 90%, rgba(30,138,76,0.14), transparent 70%),
+      #000;
+  }
+  main { max-width: 640px; }
+  .stripe {
+    height: 4px; width: 180px; margin: 0 auto 28px; border-radius: 4px;
+    background: repeating-linear-gradient(-45deg, var(--red) 0 10px, #fff 10px 20px);
+  }
+  h1 {
+    font-family: "Cinzel Decorative", "Times New Roman", serif;
+    font-weight: 700; font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.25;
+    margin: 0 0 18px; letter-spacing: .02em;
+    background: linear-gradient(100deg, #fff3c4, var(--gold) 50%, #fff3c4);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  p { color: var(--muted); font-size: 1.05rem; margin: 0 0 28px; }
+  a {
+    display: inline-block; padding: 12px 26px; border-radius: 999px;
+    color: var(--gold); border: 1px solid rgba(247,201,72,0.6); text-decoration: none;
+    text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; font-weight: 600;
+  }
+  a:hover { background: rgba(247,201,72,0.12); }
+  .star { color: var(--green); margin: 0 6px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="stripe" aria-hidden="true"></div>
+  <h1>The awards have not been presented yet</h1>
+  <p><span class="star">&#10022;</span>Check back after the Annual Awards Ceremony.<span class="star">&#10022;</span></p>
+  <a href="https://claude.ai/artifact/CU61fKSXG4shjtE7XAun2F">Back to Project Nightshade</a>
+</main>
+</body>
+</html>
